@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Gallery | Shree Gajanan Enterprises</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar-container">
+            <div class="logo">
+                <a href="index.html">
+                    <div class="logo-icon">
+                        <svg width="40" height="40" viewBox="0 0 112 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="112" height="112" rx="15" fill="#C4E8C4" fill-opacity="0.3"/>
+                            <path d="M48 20V92M48 20L36 32M48 20L60 32" stroke="#1E5DA2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M72 20V92M72 92L60 80M72 92L84 80" stroke="#48C339" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                            <rect x="25" y="10" width="62" height="10" rx="2" fill="#888888"/>
+                            <path d="M25 20V92M87 20V92M25 92H87" stroke="#333333" stroke-width="2"/>
+                            <path d="M10 30L20 40M10 50L20 60M10 70L20 80" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M102 30L92 40M102 50L92 60M102 70L92 80" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round"/>
+                            <rect x="91" y="56" width="10" height="15" rx="1" fill="#333333"/>
+                            <circle cx="96" cy="61" r="2" fill="white"/>
+                            <circle cx="96" cy="66" r="2" fill="white"/>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <h1>SHREE GAJANAN</h1>
+                        <p>ENTERPRISES</p>
+                    </div>
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#products">Manufacturing & Products</a></li>
+                    <!-- <li><a href="#services">Services</a></li> -->
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="#quote" class="quote-btn">REQUEST A QUOTE</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero gallery-hero">
+        <div class="container">
+            <h1 class="reveal">Our Manufacturing <span class="green-text">Portfolio</span></h1>
+            <p class="reveal">Explore our high-precision elevator components and custom structural installations.</p>
+        </div>
+    </section>
+
+    <section class="gallery-main">
+        <div class="container">
+            
+            <div class="filter-buttons reveal">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="cabins">Elevator Cabins</button>
+                <button class="filter-btn" data-filter="frames">Main Frames</button>
+                <button class="filter-btn" data-filter="components">Components</button>
+            </div>
+
+            <div class="gallery-grid-detailed">
+                <div class="gallery-card reveal" data-category="cabins">
+                    <div class="gallery-img-container">
+                        <img src="https://images.unsplash.com/photo-1541312386-3507119f4e24?auto=format&fit=crop&q=80&w=800" alt="Luxury Glass Cabin">
+                        <div class="gallery-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="gallery-desc">
+                        <h4>Panoramic Glass Cabin</h4>
+                        <p>Custom commercial installation for corporate hub.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card reveal" data-category="frames">
+                    <div class="gallery-img-container">
+                        <img src="https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8?auto=format&fit=crop&q=80&w=800" alt="Heavy Duty Frame">
+                        <div class="gallery-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="gallery-desc">
+                        <h4>Industrial Main Frame</h4>
+                        <p>Heavy-duty structural steel for 3-ton capacity lift.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card reveal" data-category="components">
+                    <div class="gallery-img-container">
+                        <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&q=80&w=800" alt="Guide Rail Bracket">
+                        <div class="gallery-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="gallery-desc">
+                        <h4>Precision Guide Brackets</h4>
+                        <p>Laser-cut components for high-speed elevators.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card reveal" data-category="cabins">
+                    <div class="gallery-img-container">
+                        <img src="https://images.unsplash.com/photo-1517404215738-15263e9f9178?auto=format&fit=crop&q=80&w=800" alt="Modern Cabin">
+                        <div class="gallery-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="gallery-desc">
+                        <h4>Stainless Steel Cabin</h4>
+                        <p>Brushed finish with integrated LED lighting.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card reveal" data-category="frames">
+                    <div class="gallery-img-container">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="Cantilever Frame">
+                        <div class="gallery-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="gallery-desc">
+                        <h4>Cantilever L-Frame</h4>
+                        <p>Optimized for residential MRL elevator systems.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-cta reveal">
+        <div class="container">
+            <h3>Need a Custom Component?</h3>
+            <p>Our engineers can manufacture parts based on your specific blueprints.</p>
+            <a href="contact.html" class="btn">Request Custom Design</a>
+        </div>
+    </section>
+
+   <section id="contact" class="contact-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Get In <span class="green-text">Touch</span></h2>
+            <p>Have a requirement for elevator components? Send us an inquiry and our technical team will get back to you.</p>
+        </div>
+
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="info-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Factory Location</h4>
+                        <p>Plot No. 42, Industrial Area, Sector 3, Pune, Maharashtra, India</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Call Us</h4>
+                        <p>+91 98XXX XXXXX</p>
+                        <p>+91 20 XXXX XXXX</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email Us</h4>
+                        <p>info@shreegajanan.com</p>
+                        <p>sales@shreegajanan.com</p>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121059.0344739699!2d73.7805654!3d18.5248902!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf2e67461101%3A0x828d43105d9dd871!2sPune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" 
+                        width="100%" height="200" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form id="inquiryForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="product">Product of Interest</label>
+                        <select id="product" name="product">
+                            <option value="cabins">Elevator Cabins</option>
+                            <option value="frames">Structural Frames</option>
+                            <option value="brackets">Brackets & Components</option>
+                            <option value="other">Other Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your requirements..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">SEND INQUIRY</button>
+                </form>
+                <div id="formResponse" class="form-status"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <footer class="main-footer">
+    <div class="container footer-grid">
+        <!-- Column 1: Company Info -->
+        <div class="footer-col about-col">
+            <div class="footer-logo">
+                <svg width="40" height="40" viewBox="0 0 112 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M48 20V92M48 20L36 32M48 20L60 32" stroke="#1E5DA2" stroke-width="6"/>
+                    <path d="M72 20V92M72 92L60 80M72 92L84 80" stroke="#48C339" stroke-width="6"/>
+                </svg>
+                <div class="logo-text">
+                    <h2>SHREE GAJANAN</h2>
+                    <p>ENTERPRISES</p>
+                </div>
+            </div>
+            <p class="company-brief">
+                Shree Gajanan Enterprises is a premier manufacturer specializing in high-precision elevator components. We are committed to safety, engineering excellence, and durable vertical transport solutions since our inception.
+            </p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Our Services</a></li>
+                <li><a href="#projects">Project Gallery</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Our Products -->
+        <div class="footer-col">
+            <h3>Our Products</h3>
+            <ul>
+                <li><a href="#products">Elevator Cabins</a></li>
+                <li><a href="#products">Structural Frames</a></li>
+                <li><a href="#products">Guide Rail Brackets</a></li>
+                <li><a href="#products">Machine Bed Plates</a></li>
+                <li><a href="#products">Custom Components</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4: Contact Info -->
+        <div class="footer-col">
+            <h3>Contact Information</h3>
+            <ul class="contact-details">
+                <li><i class="fas fa-phone-alt"></i> +91 98XXX XXXXX</li>
+                <li><i class="fas fa-envelope"></i> sales@shreegajanan.com</li>
+                <li><i class="fas fa-map-marker-alt"></i> Plot No. 42, Industrial Area, Sector 3, Pune, MH</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+        <div class="container">
+            <p>&copy; 2026 Shree Gajanan Enterprises. All Rights Reserved. | <a href="#">Privacy Policy</a></p>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
